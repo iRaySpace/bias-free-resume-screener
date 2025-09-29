@@ -1,0 +1,15 @@
+Juan Dela Cruz
+Email: juandelacruz@example.com | Phone: +63 912 345 6789
+Address: Quezon City, Philippines
+
+Education
+BS Computer Science, Ateneo de Manila University, 2017
+
+Experience
+Software Engineer, XYZ Solutions Inc. (2019–Present)
+- Developed REST APIs in Java and Spring Boot
+- Designed and deployed microservices on AWS ECS
+- Improved database performance by 20% with indexing and caching
+
+Skills
+Java, Spring Boot, AWS, PostgreSQL, Docker, Git

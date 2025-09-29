@@ -1,0 +1,15 @@
+John Smith
+Email: johnsmith@example.com | Phone: +63 934 567 8901
+Address: Cebu City, Philippines
+
+Education
+BS Information Technology, University of San Carlos, 2016
+
+Experience
+Backend Developer, GlobalSoft (2018–Present)
+- Designed scalable microservices in Node.js
+- Integrated third-party APIs for payment processing
+- Deployed applications using Docker and Kubernetes
+
+Skills
+Node.js, Express, MongoDB, Docker, Kubernetes, REST APIs

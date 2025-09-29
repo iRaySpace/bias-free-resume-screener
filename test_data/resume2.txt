@@ -1,0 +1,15 @@
+Maria Santos
+Email: mariasantos@example.com | Phone: +63 923 456 7890
+Address: Makati, Philippines
+
+Education
+BS Statistics, University of the Philippines, 2018
+
+Experience
+Data Analyst, FinTech Innovations (2020–Present)
+- Created Tableau dashboards for financial risk monitoring
+- Built Python scripts to clean and analyze transaction data
+- Collaborated with engineers to optimize ETL pipelines
+
+Skills
+Python, SQL, Tableau, Pandas, Excel, Data Visualization

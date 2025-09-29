@@ -1,0 +1,56 @@
+Ivan Ray Altomera
+Role: Backend Software Engineer | Python, Java, AWS
+Email: irayspacii@gmail.com | Location: Cagayan de Oro City, Philippines | Blog: https://irayspace.substack.com/
+
+Summary
+Backend-focused software engineer with 8+ years of experience building scalable systems across fintech, healthcare, and SaaS. Specializes in Java, Python, and AWS cloud architecture. Holds the AWS Solutions Architect - Associate certification.
+
+Key Accomplishments:
+Scaled a mobile POS system from 0 to hundreds of SME users nationwide.
+Reduced infrastructure costs by automating AWS cleanup and optimizing EC2/RDS usage.
+Improved delivery speed and reliability by leading DevOps initiatives (CI/CD, CloudWatch dashboards, developer onboarding).
+
+Technical Skills
+Backend & Languages
+Java, Spring Boot, Python, FastAPI, Streamlit, Frappe, ERPNext
+
+Cloud & DevOps
+AWS (EC2, S3, RDS, CloudWatch, ECS, ASG, CloudFront), Docker, GitLab CI/CD, Ansible, Terraform, Nginx
+
+Databases & Frontend
+MySQL, MongoDB, Amazon RDS, Clickhouse, Vue.js, Nuxt
+
+Experience
+Lead Software Engineer
+Stash PH | (Jan 2025 – Present)
+Reduced critical data migration time from 1-2 days to under 1 hour using Python, significantly cutting compute costs.
+Accelerated release cycles by introducing CI/CD pipelines, dropping deployment time from half a day to 20 minutes.
+Increased system reliability with real-time CloudWatch dashboards (EC2, RDS, Lambda) and automated Discord alerts.
+Leading the migration of core services from Java 8 to Java 21 with Spring Boot for improved performance and maintainability.
+Mentoring and guiding 4 engineers (3 junior, 1 senior) in best practices and cloud architecture.
+
+Software Engineer
+Stash PH | (Apr 2023 – Dec 2024)
+Delivered complex backend features and maintained high-availability brownfield systems built on Java + Spring Boot.
+Contributed to AWS cost optimization strategies and observability initiatives.
+Supported healthcare integrations (billing, claims) with strict uptime and availability requirements.
+
+Senior Developer
+KaHero | (Aug 2021 – Apr 2023)
+Scaled a mobile Point-of-Sale (POS) platform from launch to hundreds of small and medium-enterprise users.
+Designed the backend infrastructure using Firebase (20+ serverless functions) for cross-platform Flutter applications.
+Automated payments and subscriptions via Stripe & PayMongo, reducing manual update time from 1 hour to minutes.
+Applied clean architecture principles to ensure long-term maintainability and scalability of the platform.
+
+Junior Developer / Developer
+Bai Web and Mobile Labs | (Jan 2017 – Aug 2021)
+Customized ERP systems (using JavaScript, Python, ERPNext) for pharmaceutical, retail, and distribution clients across Africa and the Middle East.
+Initiated an open-source POS project that was adopted by a small but growing user base.
+
+Education
+Bachelor's degree, Computer Science
+Xavier University - Ateneo de Cagayan | (2014–2018)
+
+Certifications
+AWS Certified Solutions Architect - Associate
+Amazon Web Services Training and Certification

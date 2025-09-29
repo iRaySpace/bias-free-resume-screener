@@ -1,0 +1,31 @@
+About the job
+Location: Remote (with optional office visits in Prague and meetups in Manila)
+Experience Required: 6+ years
+
+
+About the Role
+
+Join our Filipino team of engineers who design and build API and Data solutions that play a critical role in our internal and customer-facing offerings. You’ll be expected to think outside the box, design and defend solutions, and adapt quickly to new challenges—all while collaborating closely with your team.
+
+
+Key Responsibilities
+
+Back-End Development: Build and maintain back-end solutions with a focus on cloud-based infrastructure in AWS.
+Solution Design: Assist in creating and updating solution design documents for ongoing projects.
+Ownership & Communication: Take ownership of your work, communicate effectively, and collaborate with teammates—no lone wolves.
+Adaptability & Learning: Tackle new technologies and requirements outside your current expertise, learning quickly through pattern-based thinking.
+
+
+Requirements
+
+Advanced Node.js & TypeScript knowledge with experience building microservices and scalable solutions.
+Strong background in cloud-based software development, preferably on AWS.
+Basic AWS proficiency with practical project experience.
+Understanding of Atlassian tools (JIRA, Confluence).
+Strong problem-solving and quick learning skills.
+
+
+Nice-to-Have Skills
+
+Basic knowledge of PHP (Laravel, Symfony, or similar frameworks).
+Understanding of CI/CD pipelines and how they contribute to solution design.
